@@ -8,6 +8,6 @@ In the following pictures you can see the comparisons between the following grap
 *   Graph 5-is "G_20000_160000_0" graph with 20000 nodes and 160000 edges.
 *   Graph 6-is "G_30000_240000_0" graph with 30000nodes and 240000 edges.
 
-* ![](https://github.com/noahaim/Ex3/blob/master/wik_images/shortest%20path.jpeg)
-* ![](https://github.com/noahaim/Ex3/blob/master/wik_images/node%20connected%20%20components.jpeg)
-* ![](https://github.com/noahaim/Ex3/blob/master/wik_images/graph%20connected%20components.jpeg)
+* ![](https://github.com/noahaim/Ex3/blob/master/wik_images/connectd%20component.jpeg)
+* ![](https://github.com/noahaim/Ex3/blob/master/wik_images/shortes%20path.jpeg)
+* ![](https://github.com/noahaim/Ex3/blob/master/wik_images/connected%20components.jpeg)
