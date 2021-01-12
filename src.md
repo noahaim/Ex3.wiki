@@ -48,4 +48,4 @@ this class have field named my_graph that holds a DiGraph.
 * -connected_component-get node and return list of the Strongly Connected Component that this node is part of using bfs algorithm. bfs algorithm get src and Boolean that if he is true run the bfs on graph transpose and if false on the original graph. Updates in each node his tag to 0 if there is path from src to him and from him to src.this function send id to bfs with true and make list of all the node id have path to them and then send id with folse and remove from that list if there is no path from the node in the list to id node. 
 * -connected_components-return list of list of all the Strongly Connected Component in the graph.
 * -plot_graph-plots the graph  If the nodes have a position, the nodes will be placed there.
-             Otherwise, they will be placed in a random  x y in range(0,100).
+             Otherwise, they will be placed in a random  x y in range (0,|v|).
